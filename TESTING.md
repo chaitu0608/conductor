@@ -12,7 +12,7 @@ Tested by **Chaitanya Dhamdhere** on 2026-12-02, from this repository's own code
 
 | Step | Result | Time | Command |
 |---|---|---|---|
-| validate | PASS | 0s | `python3 '/private/tmp/claude-501/-Users-chaitu0608-Library-Application-Support-Claude-scratch-workspaces-db5d305c-9545-4198-b22e-df2d6bf5783` |
+| validate | PASS | 0s | `python3 skillcheck.py 'skills/*/SKILL.md' plugin.json .claude-plugin/marketplace.json` |
 
 ## What this means
 
