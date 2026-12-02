@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) · License: Apache-2.0
+
 # Conductor Plugin
 
 **Measure twice, code once.**
